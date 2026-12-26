@@ -16,6 +16,9 @@ Java · Spring Boot · Docker · GitHub · Postman · n8n
 - AI Agent 框架
 - 英语
 
+## 🚀 我的项目
+- [InsightFeed](https://github.com/yumuhunzhu03/insightfeed) — AI 资讯聚合后端：定时抓取 RSS、大模型生成摘要与标签（Java / Spring Boot / Docker）
+
 ## 🗂️ 仓库导航
 
 ### AI Agent
